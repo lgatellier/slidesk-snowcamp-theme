@@ -29,7 +29,15 @@
   opacity: 0.90;
 }
 
+.content:has(> .speaker) {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+}
+
 .speaker {
+  flex: 1;
+  display: flow-root;
   margin: 3vh;
 
   figure.speaker-photo {
@@ -54,10 +62,6 @@
 
 .speaker:only-child {
   margin: 5vh;
-}
-
-.speaker::after {
-  clear: right;
 }
 
 .split .content {
