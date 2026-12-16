@@ -18,6 +18,8 @@ Add the `cover` class to your first slide to get the SnowCamp banner:
 ## My talk title .[cover]
 ```
 
+![Cover slide](preview/cover.webp)
+
 ## Sponsors slide
 
 A "Merci aux sponsors" slide with the 2027 sponsors (Étoile, Flocon) and partners:
@@ -26,9 +28,32 @@ A "Merci aux sponsors" slide with the 2027 sponsors (Étoile, Flocon) and partne
 !include(themes/@lgatellier__snowcamp/sponsors.sdf)
 ```
 
+![Sponsors slide](preview/sponsors.webp)
+
 ## Layout classes
 
-- `.[title-top]`: title at the top of the slide
-- `.[text-left]`: left-aligned text and headings
-- `.[split]`: two columns, using `<div class="content"><div>…</div><div>…</div></div>`
-- `.speaker`: speaker block with a round photo (see `speakers.sdf` and `speaker-single.sdf`)
+### `.[title-top]`
+
+Title at the top of the slide (see `title_top.sdf`).
+
+![title-top layout](preview/title-top.webp)
+
+### `.[text-left]`
+
+Left-aligned text and headings (see `text_left.sdf`).
+
+![text-left layout](preview/text-left.webp)
+
+### `.[split]`
+
+Two columns, using `<div class="content"><div>…</div><div>…</div></div>` (see `splited.sdf`).
+
+![split layout](preview/split.webp)
+
+### `.speaker`
+
+Speaker block with a round photo (see `speaker-single.sdf` and `speakers.sdf`).
+
+![One speaker](preview/speaker.webp)
+
+![Two speakers](preview/speakers.webp)
