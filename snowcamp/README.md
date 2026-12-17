@@ -2,6 +2,8 @@
 
 SliDesk theme for talks at [SnowCamp 2027](https://snowcamp.io/) (Grenoble, 14–16 January 2027).
 
+Source code, issues and contributions: [github.com/lgatellier/slidesk-snowcamp-theme](https://github.com/lgatellier/slidesk-snowcamp-theme).
+
 ## Install
 
 ```sh
